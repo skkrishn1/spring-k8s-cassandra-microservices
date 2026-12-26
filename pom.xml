@@ -32,7 +32,7 @@
 		<!-- spring-cloud-kubernetes-client-config version is provided by the
 		     Spring Cloud BOM import below; no explicit override needed. -->
 
-		<cassandra-java-driver.version>4.8.0</cassandra-java-driver.version>
+		<cassandra-java-driver.version>4.14.1</cassandra-java-driver.version>
 
 		<!-- Third Parties -->
 		<common-fileupload>1.5</common-fileupload>
@@ -128,7 +128,7 @@
 			<dependency>
 				<groupId>com.datastax.oss</groupId>
 				<artifactId>native-protocol</artifactId>
-				<version>1.4.11</version>
+				<version>1.5.1</version>
 			</dependency>
 
 			<!-- Third party -->
