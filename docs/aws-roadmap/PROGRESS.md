@@ -7,6 +7,8 @@ Architect – Associate exam (SAA-C03).
 
 _Last updated: 25 Dec 2026_
 
+Full plan (phases, checklists, study plan): [ROADMAP.md](ROADMAP.md). Issues and fixes: [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
+
 ## Where we are
 
 **Phase 0 (run locally), Level 1 done.** All three services run as Java processes against Cassandra in Docker,
