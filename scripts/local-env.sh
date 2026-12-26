@@ -8,7 +8,7 @@
 # Works in both bash and zsh.
 
 # --- Java 11 (the project targets 11; Groovy 2.5 in the deps breaks on 17) ---
-export J11=/usr/lib/jvm/java-11-openjdk-amd64/bin/java
+export J11="${J11:-/usr/lib/jvm/java-11-openjdk-amd64/bin/java}"   # override by setting J11 before sourcing
 
 # --- Turn off Spring Cloud Kubernetes outside a cluster ---
 export SPRING_CLOUD_KUBERNETES_ENABLED=false
