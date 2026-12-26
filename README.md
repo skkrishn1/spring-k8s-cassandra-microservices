@@ -29,6 +29,8 @@ GitHub Actions, Spinnaker and Cassandra / Amazon Keyspaces.
 | Doc | What's in it |
 | --- | --- |
 | [docs/aws-roadmap/ROADMAP.md](docs/aws-roadmap/ROADMAP.md) | The full 8-phase plan: execution checklists, local test checklist, study plan |
+| [docs/aws-roadmap/learning/CONTAINERS_AND_DOCKER.md](docs/aws-roadmap/learning/CONTAINERS_AND_DOCKER.md) | Virtualization, containers and Docker foundations (before Kubernetes) |
+| [docs/aws-roadmap/learning/KUBERNETES_CONCEPTS.md](docs/aws-roadmap/learning/KUBERNETES_CONCEPTS.md) | Kubernetes concepts explained with this repo's `deploy/` manifests |
 | [docs/aws-roadmap/PROGRESS.md](docs/aws-roadmap/PROGRESS.md) | Phase-by-phase status, what's done, next steps |
 | [docs/aws-roadmap/TROUBLESHOOTING.md](docs/aws-roadmap/TROUBLESHOOTING.md) | Every issue hit, with exact errors, root causes and fixes |
 
