@@ -47,6 +47,8 @@ stop-all --cass               # stop everything
 
 ## Issues found and fixed
 
+Full write-ups (exact errors, root causes, commands, lessons): [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
+
 | # | Symptom | Root cause | Fix |
 | --- | --- | --- | --- |
 | 1 | `./mvnw: Permission denied` | Wrapper committed without the execute bit | `chmod +x mvnw` + `git update-index --chmod=+x mvnw` |

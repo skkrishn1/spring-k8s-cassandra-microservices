@@ -25,7 +25,8 @@ from a laptop to a production-style platform on AWS (EC2 Auto Scaling, ECS Farga
 GitHub Actions, Spinnaker and Cassandra / Amazon Keyspaces.
 
 **Current status:** Phase 0 (run locally), Level 1 complete. See
-[docs/aws-roadmap/PROGRESS.md](docs/aws-roadmap/PROGRESS.md) for what's done, issues fixed and next steps.
+[docs/aws-roadmap/PROGRESS.md](docs/aws-roadmap/PROGRESS.md) for what's done and next steps, and
+[docs/aws-roadmap/TROUBLESHOOTING.md](docs/aws-roadmap/TROUBLESHOOTING.md) for every issue hit and how it was fixed.
 
 **Quick local run** (Linux, JDK 11 to run, Docker for Cassandra):
 
