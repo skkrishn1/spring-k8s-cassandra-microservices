@@ -21,3 +21,6 @@ dist
 .factorypath
 # Added by code-review-graph
 .code-review-graph/
+
+# Local run logs (scripts/local-env.sh)
+logs/

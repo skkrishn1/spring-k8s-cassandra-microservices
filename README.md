@@ -18,6 +18,23 @@ This repository contains sample inventory microservices to demonstrate how to us
   - **Exposition Layer** : uses Spring Data REST for API generation
 - [`gateway-service`](gateway-service): Spring Cloud Gateway to route to the microservices
 
+## AWS Architect Roadmap (work in progress)
+
+This fork is being used for a hands-on AWS Solutions Architect learning programme: taking these services
+from a laptop to a production-style platform on AWS (EC2 Auto Scaling, ECS Fargate, EKS), with Terraform,
+GitHub Actions, Spinnaker and Cassandra / Amazon Keyspaces.
+
+**Current status:** Phase 0 (run locally), Level 1 complete. See
+[docs/aws-roadmap/PROGRESS.md](docs/aws-roadmap/PROGRESS.md) for what's done, issues fixed and next steps.
+
+**Quick local run** (Linux, JDK 11 to run, Docker for Cassandra):
+
+```bash
+./mvnw clean package -DskipTests
+source scripts/local-env.sh
+run-all && smoke-test
+```
+
 ## 1. Objectives
 
 Show a working set of microservices illustrating how to build Spring microservices with Kubernetes and Cassandra.
