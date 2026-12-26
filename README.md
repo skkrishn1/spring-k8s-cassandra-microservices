@@ -26,6 +26,7 @@ GitHub Actions, Spinnaker and Cassandra / Amazon Keyspaces.
 
 | Doc | What's in it |
 | --- | --- |
+| [docs/aws-roadmap/ROADMAP.md](docs/aws-roadmap/ROADMAP.md) | The full 8-phase plan: execution checklists, local test checklist, study plan |
 | [docs/aws-roadmap/PROGRESS.md](docs/aws-roadmap/PROGRESS.md) | Phase-by-phase status, what's done, next steps |
 | [docs/aws-roadmap/TROUBLESHOOTING.md](docs/aws-roadmap/TROUBLESHOOTING.md) | Every issue hit, with exact errors, root causes and fixes |
 
