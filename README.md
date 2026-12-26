@@ -8,6 +8,8 @@ This repository contains sample inventory microservices to demonstrate how to us
 - [Cedrick Lunven](https://github.com/clun) - twitter handdle [@clun](https://twitter.com/clunven)
 - [Chris Splinter](https://github.com/csplinter)
 - [Frank Moley](https://github.com/fpmoles) - twitter handle [@fpmoles](https://twitter.com/fpmoles)
+- [Suresh Kumar](https://github.com/skkrishn1) - maintainer of this fork; AWS architect roadmap, local run fixes and docs
+- Claude (Anthropic) - AI pair programmer: troubleshooting, local run scripts and documentation
 
 #### Modules:
 - [`microservice-spring-boot`](microservice-spring-boot): Service for Products
